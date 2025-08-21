@@ -1,0 +1,11 @@
+## Pages
+- [About TechFlow - Our Story, Team & Values](/about): Learn about TechFlow
+- [Careers & Jobs - Join TechFlow Team](/careers): Join TechFlow
+- [Case Studies & Portfolio - TechFlow Success Stories](/casestudies): Explore TechFlow
+- [Contact TechFlow - Get in Touch with Our Team](/contact): Contact TechFlow for IT solutions, staffing services, and technology consulting. Reach out via phone, email, or visit our offices in San Francisco, New York, and Austin.
+- [Industries We Serve - TechFlow Sector Expertise](/industries): TechFlow serves diverse industries including healthcare, finance, e-commerce, education, automotive, aerospace, energy, and government sectors.
+- [IT Consultancy Services - TechFlow Solutions](/services): Comprehensive IT consultancy services including custom development, cloud solutions, cybersecurity, mobile apps, data analytics, and digital transformation.
+- [IT Staffing Solutions - TechFlow Talent Services](/staffing): Find top IT talent with TechFlow
+- [Our Courses - Upskill with TechFlow](/courses): Explore a wide range of tech courses at TechFlow. From web development to data science and cybersecurity, find the right course to boost your career.
+- [Tech Blog & Insights - TechFlow Knowledge Hub](/blog): Stay updated with the latest technology trends, best practices, and insights from TechFlow
+- [TechFlow - Your Partner in IT Consulting & Talent Solutions](/home): Empowering businesses with smart technology and world-class talent. TechFlow provides expert IT consulting and staffing solutions to drive your success.
